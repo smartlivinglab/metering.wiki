@@ -1,4 +1,4 @@
-# **Foreword**
+
 
 ## * What is this project about?
 This project was made as an opportunity for both University (Politehnica University of Bucharest) and High School students to learn some new things about Automations Engineering that will help them out in their future carrers.
