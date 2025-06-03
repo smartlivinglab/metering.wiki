@@ -1,17 +1,17 @@
-## * What is this project about?
+## What is this project about?
 This project was made as an opportunity for both University (Politehnica University of Bucharest) and High School students to learn some new things about Automations Engineering that will help them out in their future carrers.
 The idea is simple: connect a PLC and see and control the output of the values created in it in Ignition SCADA. 
 Just import a project inside of a PLC that has some values inside of it, and manage all of them inside of Ignition.
 
-## *** What is its final goal?**
+## What is its final goal?
 To use all the knowledge we gathered and connect PLCs to a classroom’s outlets and see the power used by each one of them to better manage electric utilities and costs. (The project will hopefully be scaled up, if everything goes well)
 
-## *** What worked and what didn’t work?**
+## What worked and what didn’t work?
 We first tried learning how to use basic Arduino sensors and it did not work out in our favor, the Arduino libraries we had to use were not first-party and lacked proper documentation so we ran in a lot of issues, also, for PLCs we have to use an OPC UA connection instead of Modbus, so it is better to learn on something more similar and get used to programs like Siemens TIA.
 We eventually came back to Arduino, but we had other issues with our PLC hardware setup, and could not fully test everything together.
 Also, doing this will help us get a good grasp on how the more industrialized process will look like and we will not encounter such issues
 
-## *** What is necessary for this project?**
+## What is necessary for this project?
 (DISCLAIMER: This project probably works with other hardware and software, but this is what we used and have done our testing on)
 
 Hardware:
