@@ -12,7 +12,7 @@ We eventually came back to Arduino, but we had other issues with our PLC hardwar
 Also, doing this will help us get a good grasp on how the more industrialized process will look like and we will not encounter such issues
 
 ## What is necessary for this project?
-(DISCLAIMER: This project probably works with other hardware and software, but this is what we used and have done our testing on)
+_(DISCLAIMER: This project probably works with other hardware and software, but this is what we used and have done our testing on)_
 
 Hardware:
 
