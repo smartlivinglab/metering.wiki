@@ -1,18 +1,18 @@
 # **Contents:**
 
-**## 1. Foreword**
+## **1. Foreword**
 * What is the project about?
 * What is its final goal?
 * What worked and what didn’t work?
 * What is necessary for this project?
 
-**## 2. Arduino**
+## **2. Arduino**
 * Arduino initial setup
 * Arduino code
 * Errors encountered
 * Why we wanted to move on from Arduino, but didn’t
 
-**## 3. Virtual Machine for Siemens TIA**
+## **3. Virtual Machine for Siemens TIA**
 * Setup for VMware Workstation Pro
 * Choosing an operating system for the project
 * Setting up host and VM IPv4 settings
