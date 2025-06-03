@@ -1,4 +1,4 @@
-**# Contents:**
+# **Contents:**
 
 **## 1. Foreword**
 * What is the project about?
