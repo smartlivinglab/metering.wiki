@@ -1,6 +1,4 @@
-
-
-* What is this project about?
+## * What is this project about?
 This project was made as an opportunity for both University (Politehnica University of Bucharest) and High School students to learn some new things about Automations Engineering that will help them out in their future carrers.
 The idea is simple: connect a PLC and see and control the output of the values created in it in Ignition SCADA. 
 Just import a project inside of a PLC that has some values inside of it, and manage all of them inside of Ignition.
