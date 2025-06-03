@@ -17,20 +17,20 @@
 * Choosing an operating system for the project
 * Setting up host and VM IPv4 settings
 
-**## 4. Siemens TIA**
+## **4. Siemens TIA**
 * TIA 19 setup
 * How to connect the PLC inside of TIA
 * The project setup + OPC UA
 
-**## 5. Ignition**
+## **5. Ignition**
 * Ignition + Designer setup
 * Connecting the PLC using OPC UA
 
-**## 6. Problems encountered**
+## **6. Problems encountered**
 
-**## 7. References**
+## **7. References**
 
-**## 8. Others things we did**
+## **8. Others things we did**
 
 
 
