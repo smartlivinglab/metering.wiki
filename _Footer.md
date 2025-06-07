@@ -12,17 +12,17 @@
 * Errors encountered
 * Why we wanted to move on from Arduino, but didn’t
 
-## **3. Virtual Machine for Siemens TIA**
+## **[3. Virtual Machine for Siemens TIA](https://github.com/banica/metering/wiki/3.-Virtual-Machine-for-Siemens-TIA)**
 * Setup for VMware Workstation Pro
 * Choosing an operating system for the project
 * Setting up host and VM IPv4 settings
 
-## **4. Siemens TIA**
+## **[4. Siemens TIA](https://github.com/banica/metering/wiki/4.-Siemens-TIA)**
 * TIA 19 setup
 * How to connect the PLC inside of TIA
 * The project setup + OPC UA
 
-## **5. Ignition**
+## **[5. Ignition](https://github.com/banica/metering/wiki/5.-Ignition)**
 * Ignition + Designer setup
 * Connecting the PLC using OPC UA
 
