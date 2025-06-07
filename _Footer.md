@@ -26,11 +26,11 @@
 * Ignition + Designer setup
 * Connecting the PLC using OPC UA
 
-## **6. Problems encountered**
+## **[6. Problems encountered](https://github.com/banica/metering/wiki/6.-Problems-encountered)**
 
-## **7. References**
+## **[7. References](https://github.com/banica/metering/wiki/7.-References)**
 
-## **8. Others things we did**
+## **[8. Others things we did](https://github.com/banica/metering/wiki/8.-Others-things-we-did)**
 
 
 
