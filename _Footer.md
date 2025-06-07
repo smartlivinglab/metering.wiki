@@ -1,6 +1,6 @@
 # **Contents:**
 
-## **1. Foreword**
+## **[1. Foreword](https://github.com/banica/metering/wiki/1.-Foreword)**
 * What is the project about?
 * What is its final goal?
 * What worked and what didn’t work?
