@@ -6,7 +6,7 @@
 * What worked and what didn’t work?
 * What is necessary for this project?
 
-## **2. Arduino**
+## **[2. Arduino](https://github.com/banica/metering/wiki/2.-Arduino)**
 * Arduino initial setup
 * Arduino code
 * Errors encountered
