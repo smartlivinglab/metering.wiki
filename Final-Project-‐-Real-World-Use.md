@@ -98,7 +98,7 @@ Now, after creating a fully working database, we had everything we needed to put
 
 ---
 
-For more details and inspecting, this is the link where you can download our project and try this for yourself (it is inside of a VM for better reproducibility):
+For more details and inspecting, this is the link where you can download our project and try this for yourself (it is inside of a VM for better reproducibility and all of the passwords and users are assigned as "admin"):
  ONEDRIVERARLINK
 
 We also wanted to include this tutorial that will help you set up our VM on your own hardware:
