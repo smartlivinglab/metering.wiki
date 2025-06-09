@@ -100,4 +100,4 @@ Now, after creating a fully working database, we had everything we needed to put
 
 For more details and inspecting, this is where you can [download our project](https://1drv.ms/u/c/782F670E281C8E08/EVZ-P7fqvdFIoFeuCgVRPxoBC6lUiX6gxy8QFT7uZWsqbg?e=Sf5owe) and try this for yourself (it is inside of a VM for better reproducibility and all of the passwords and users are assigned as "admin").
 
-We also wanted to include [this tutorial]() that will help you set up our VM on your own hardware.
+We also wanted to include [this tutorial](https://youtu.be/EzHFfa5Ez9o) that will help you set up our VM on your own hardware.
