@@ -90,8 +90,7 @@ After fully establishing how exactly we can transmit the data through Ignition, 
 //////////////////////////////////IMAGE
 ---
 
-We started learning how to create an SQL database; we chose to use MySQL. For the best possible outcome we decided to follow the related courses inside of the Inductive University:
-[https://inductiveuniversity.com/courses/ignition/databases-in-ignition/8.1](https://inductiveuniversity.com/courses/ignition/databases-in-ignition/8.1)
+We started learning how to create an SQL database; we chose to use MySQL. For the best possible outcome we decided to follow the related courses inside of the [Inductive University](https://inductiveuniversity.com/courses/ignition/databases-in-ignition/8.1)
 
 Now, after creating a fully working database, we had everything we needed to put it all together into our project, which came out looking like this, all inside of the Ignition Designer:
 
@@ -104,6 +103,3 @@ For more details and inspecting, this is the link where you can download our pro
 
 We also wanted to include this tutorial that will help you set up our VM on your own hardware:
 TUTORIALLINK
-
-```
-```
