@@ -32,6 +32,7 @@
 
 ## **[8. Others things we did](https://github.com/banica/metering/wiki/8.-Others-things-we-did)**
 
+## **[Final Project - Real World Use](https://github.com/banica/metering/wiki/Final-Project-%E2%80%90-Real-World-Use)**
 
 
 
