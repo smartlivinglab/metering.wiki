@@ -81,21 +81,21 @@ void loop() {
 ````
 
 This is the wiring layout we used to establish the Modbus connection:
+![485_Arduino_Wiring](https://github.com/banica/metering/blob/main/images/Modbus_Max485_wiring.png)
 
-//////////////////////////////////IMAGE
 ---
 
 After fully establishing how exactly we can transmit the data through Ignition, we made an OPC UA connection to the Arduino inside of the Ignition Gateway, checked that the values were being read (inside of the **Config > OPC > OPC Quick Client**), as seen in the picture below:
+![OPCQuickClient](https://github.com/banica/metering/blob/main/images/OPC_Quick_Client.jpg)
 
-//////////////////////////////////IMAGE
 ---
 
 We started learning how to create an SQL database; we chose to use MySQL. For the best possible outcome we decided to follow the related courses inside of the [Inductive University](https://inductiveuniversity.com/courses/ignition/databases-in-ignition/8.1)
 
 Now, after creating a fully working database, we had everything we needed to put it all together into our project, which came out looking like this, all inside of the Ignition Designer:
 
+![FinalUI](https://github.com/banica/metering/blob/main/images/Final_Project_UI_Designer.jpg)
 
-//////////////////////////////////IMAGE
 ---
 
 For more details and inspecting, this is the link where you can download our project and try this for yourself (it is inside of a VM for better reproducibility):
