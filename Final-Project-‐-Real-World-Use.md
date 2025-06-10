@@ -37,7 +37,7 @@ Given that we could not access the electrical panel a professor helped out and g
 
 ---
 
-As per our documentation so far we created a new Arduino project that used this code to send information through Modbus. We knew that the setup involved 3 switches so we made an array of 3 values in mA that would then be converted to A inside of Ignition. One of the values increments up until it reaches 1800 mA and then drops back to 1600, repeating this cycle so we could see the graph moving (in the attached picture you can see the wattage rising and falling repetitively, per the nature of our code):
+As per our documentation so far we created a [new Arduino project](https://github.com/banica/metering/blob/main/ArduinoModbus485_FinalProject_RealWorldUse.ino) that used this code to send information through Modbus. We knew that the setup involved 3 switches so we made an array of 3 values in mA that would then be converted to A inside of Ignition. One of the values increments up until it reaches 1800 mA and then drops back to 1600, repeating this cycle so we could see the graph moving (in the attached picture you can see the wattage rising and falling repetitively, per the nature of our code):
 
 ```cpp
 // download library: https://github.com/smarmengol/Modbus-Master-Slave-for-Arduino/releases/tag/Release1
